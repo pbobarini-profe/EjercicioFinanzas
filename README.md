@@ -13,6 +13,7 @@ Siempre que esten desarrollando asegurense tener su rama seleccionada. Cualquier
 --create de las tablas
 
 -- Tabla: TiposAsientos
+
 CREATE TABLE dbo.TiposAsientos (
     id            INT IDENTITY(1,1) NOT NULL,
     descripcion   NVARCHAR(200)     NOT NULL,
@@ -21,6 +22,7 @@ CREATE TABLE dbo.TiposAsientos (
 GO
 
 -- Tabla: TipoComprobantes
+
 CREATE TABLE dbo.TipoComprobantes (
     id            INT IDENTITY(1,1) NOT NULL,
     descripcion   NVARCHAR(200)     NOT NULL,
@@ -30,6 +32,7 @@ GO
 
 -- Tabla: Rubros
 -- tipoRubro: 1-Activo | 2-Pasivo | 3-Patrimonio Neto | 4-Ingresos | 5-Egresos
+
 CREATE TABLE dbo.Rubros (
     id            INT IDENTITY(1,1) NOT NULL,
     descripcion   NVARCHAR(200)     NOT NULL,
@@ -40,6 +43,7 @@ CREATE TABLE dbo.Rubros (
 GO
 
 -- Tabla: Cuentas
+
 CREATE TABLE dbo.Cuentas (
     id          INT IDENTITY(1,1) NOT NULL,
     descripcion NVARCHAR(200)     NOT NULL,
@@ -51,6 +55,7 @@ CREATE TABLE dbo.Cuentas (
 GO
 
 -- Tabla: Comprobantes
+
 CREATE TABLE dbo.Comprobantes (
     id                 INT IDENTITY(1,1) NOT NULL,
     descripcion        NVARCHAR(200)     NOT NULL,
@@ -66,6 +71,7 @@ GO
 
 -- Tabla: Asientos
 -- descripcion: NVARCHAR(MAX) según comentario del modelo
+
 CREATE TABLE dbo.Asientos (
     id            INT IDENTITY(1,1) NOT NULL,
     fecha         DATETIME2(7)      NOT NULL,
@@ -79,6 +85,7 @@ GO
 
 -- Tabla: Movimientos
 -- debeHaber: 1-Debe | 2-Haber
+
 CREATE TABLE dbo.Movimientos (
     id            INT IDENTITY(1,1) NOT NULL,
     cuentaId      INT               NOT NULL,
@@ -95,6 +102,7 @@ CREATE TABLE dbo.Movimientos (
 GO
 
 -- Tabla: MovimientosAsientos
+
 CREATE TABLE dbo.MovimientosAsientos (
     id           INT IDENTITY(1,1) NOT NULL,
     movimientoId INT               NOT NULL,

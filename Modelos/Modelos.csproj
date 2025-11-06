@@ -43,6 +43,8 @@
   <ItemGroup>
     <Compile Include="Comprobantes.cs" />
     <Compile Include="Cuentas.cs" />
+    <Compile Include="DtoComprobantes.cs" />
+    <Compile Include="DtoReporte.cs" />
     <Compile Include="MovimientosAsientos.cs" />
     <Compile Include="Asientos.cs" />
     <Compile Include="Rubros.cs" />

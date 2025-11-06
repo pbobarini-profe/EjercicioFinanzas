@@ -16,5 +16,12 @@ namespace EjercicioFinanzas
         {
             InitializeComponent();
         }
+
+        private void PFormBase_Load(object sender, EventArgs e)
+        {
+            // TODO: esta línea de código carga datos en la tabla 'csharpDataSet.Comprobantes' Puede moverla o quitarla según sea necesario.
+            this.comprobantesTableAdapter.Fill(this.csharpDataSet.Comprobantes);
+
+        }
     }
 }

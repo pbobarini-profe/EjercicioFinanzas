@@ -12,4 +12,6 @@ namespace Modelos
         public string descripcion { get; set; }
         public Rubros rubro{ get; set; }
     }
+
+
 }

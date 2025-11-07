@@ -55,7 +55,7 @@ namespace EjercicioFinanzas
 
                     NCuentas.Create(c);
 
-                    cuentas = NCuentas.Get(); // actualizo lista
+                    cuentas = NCuentas.Get();
 
                     cuentasBindingSource.DataSource = null;
                     cuentasBindingSource.DataSource = cuentas;

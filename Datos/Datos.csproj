@@ -43,6 +43,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Class1.cs" />
+    <Compile Include="DAsientos.cs" />
+    <Compile Include="Db.cs" />
+    <Compile Include="DComprobantes.cs" />
+    <Compile Include="DCuentas.cs" />
+    <Compile Include="DMovimientos.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -41,6 +41,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="MovimientoListado.cs" />
+    <Compile Include="NAsientos.cs" />
+    <Compile Include="NComprobantes.cs" />
+    <Compile Include="NCuentas.cs" />
+    <Compile Include="NMovimientos.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

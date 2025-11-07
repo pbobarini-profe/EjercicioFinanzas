@@ -1,4 +1,5 @@
-﻿using System;
+﻿using EjercicioFinanzas;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,10 @@ namespace EjercicioClinica
         public Menu()
         {
             InitializeComponent();
+        }
+
+        private void MovimientosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
         }
     }
 }
